@@ -1,12 +1,10 @@
 1. Stop and remove all containers and images:
-
 ```
 # Delete all containers
 docker rm $(docker ps -a -q)
 # Delete all images
 docker rmi $(docker images -q)
 ```
-
 2. First pull nodata image: ```docker pull musitproject/oracle-12c:nodata```
 3. Then start the nodata image with name ```orcl```: ```docker run --shm-size=4g -d -p 1521:1521 --name orcl musitproject/oracle-12c:nodata```
 4. Check that the container has started properly: ```docker ps | grep orcl```
