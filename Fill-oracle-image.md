@@ -12,4 +12,5 @@
 9. Commit container ```orcl``` as testdata
 ```docker commit orcl musitproject/oracle-12c:testdata```
 10. Push the new testdata tag
+
 ```docker push musitproject/oracle-12c:testdata```
